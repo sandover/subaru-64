@@ -1,0 +1,6 @@
+#? ra dec filter sw sh rerun
+351.80954 0.26319 HSC-I 51asec 34asec pdr3_dud_rev
+351.81089 0.26374 HSC-R 51asec 34asec pdr3_dud_rev
+351.69295 0.21395 HSC-Z 51asec 34asec pdr3_dud_rev
+351.86309 0.28533 HSC-Y 51asec 34asec pdr3_dud_rev
+351.69005 0.21273 HSC-G 51asec 34asec pdr3_dud_rev

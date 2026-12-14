@@ -1,0 +1,7 @@
+#? ra dec filter sw sh rerun
+354.39942 1.62348 HSC-Z 20asec 20asec pdr3_wide
+353.22638 1.09196 HSC-I 20asec 20asec pdr2_wide
+354.39700 1.63000 HSC-I 23asec 22asec pdr2_wide
+353.17055 0.90947 HSC-I 17asec 17asec pdr2_dud
+353.17055 0.90947 HSC-I 17asec 17asec pdr1_deep
+351.86598 0.28697 HSC-Y 17asec 17asec pdr2_dud

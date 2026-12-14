@@ -1,0 +1,138 @@
+{
+  "found": [
+    {
+      "H493018 T09": [
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493018*4C2015 07 20.56742 23 32 34.56 +00 54 11.0          25.4 i      T09",
+          "obsid": "LvuBrpFo0000C9tN010000004",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493018*4C2015 07 20.56742 23 32 34.56 +00 54 11.0          25.4 i      T09 (LvuBrpFo0000C9tN010000004) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:40:21.980_0000C9tN_01",
+          "submission_id": "2026-08-26T12:40:21.980_0000C9tN"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493018 4C2015 07 20.59926 23 32 34.50 +00 54 10.9          25.3 i      T09",
+          "obsid": "LvuBrpFo0000C9tN010000005",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493018 4C2015 07 20.59926 23 32 34.50 +00 54 10.9          25.3 i      T09 (LvuBrpFo0000C9tN010000005) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:40:21.980_0000C9tN_01",
+          "submission_id": "2026-08-26T12:40:21.980_0000C9tN"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493018 4C2015 07 20.61380 23 32 34.48 +00 54 10.9          24.8 i      T09",
+          "obsid": "LvuBrpFo0000C9tN010000006",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493018 4C2015 07 20.61380 23 32 34.48 +00 54 10.9          24.8 i      T09 (LvuBrpFo0000C9tN010000006) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:40:21.980_0000C9tN_01",
+          "submission_id": "2026-08-26T12:40:21.980_0000C9tN"
+        }
+      ]
+    },
+    {
+      "H493019 T09": [
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493019*4C2015 07 22.54282 23 32 31.21 +00 53 58.1          24.7 z      T09",
+          "obsid": "LvuC652K0000C9tR010000001",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493019*4C2015 07 22.54282 23 32 31.21 +00 53 58.1          24.7 z      T09 (LvuC652K0000C9tR010000001) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:55:05.144_0000C9tR_01",
+          "submission_id": "2026-08-26T12:55:05.144_0000C9tR"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493019 4C2015 07 22.55739 23 32 31.19 +00 53 57.9          25.0 z      T09",
+          "obsid": "LvuC652K0000C9tR010000002",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493019 4C2015 07 22.55739 23 32 31.19 +00 53 57.9          25.0 z      T09 (LvuC652K0000C9tR010000002) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:55:05.144_0000C9tR_01",
+          "submission_id": "2026-08-26T12:55:05.144_0000C9tR"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493019 4C2015 07 22.58648 23 32 31.12 +00 53 57.6          25.6 z      T09",
+          "obsid": "LvuC652K0000C9tR010000003",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493019 4C2015 07 22.58648 23 32 31.12 +00 53 57.6          25.6 z      T09 (LvuC652K0000C9tR010000003) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:55:05.144_0000C9tR_01",
+          "submission_id": "2026-08-26T12:55:05.144_0000C9tR"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H493019 4C2015 07 22.60096 23 32 31.11 +00 53 57.4          25.1 z      T09",
+          "obsid": "LvuC652K0000C9tR010000004",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H493019 4C2015 07 22.60096 23 32 31.11 +00 53 57.4          25.1 z      T09 (LvuC652K0000C9tR010000004) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-08-26T12:55:05.144_0000C9tR_01",
+          "submission_id": "2026-08-26T12:55:05.144_0000C9tR"
+        }
+      ]
+    },
+    {
+      "H497339 T09": [
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H497339*4C2015 07 23.55847 23 32 29.40 +00 53 50.7          24.9 y      T09",
+          "obsid": "LxKIt30s0000CLbj010000001",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H497339*4C2015 07 23.55847 23 32 29.40 +00 53 50.7          24.9 y      T09 (LxKIt30s0000CLbj010000001) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-11-21T20:10:05.054_0000CLbj_01",
+          "submission_id": "2026-11-21T20:10:05.054_0000CLbj"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H497339 4C2015 07 23.58745 23 32 29.35 +00 53 50.6          25.3 y      T09",
+          "obsid": "LxKIt30s0000CLbj010000002",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H497339 4C2015 07 23.58745 23 32 29.35 +00 53 50.6          25.3 y      T09 (LxKIt30s0000CLbj010000002) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-11-21T20:10:05.054_0000CLbj_01",
+          "submission_id": "2026-11-21T20:10:05.054_0000CLbj"
+        },
+        {
+          "iau_desig": null,
+          "input_type": "trkSub",
+          "obs80": "     H497339 4C2015 07 23.60209 23 32 29.33 +00 53 50.4          25.9 y      T09",
+          "obsid": "LxKIt30s0000CLbj010000003",
+          "obssubid": null,
+          "ref": null,
+          "status": "I",
+          "status_decoded": "     H497339 4C2015 07 23.60209 23 32 29.33 +00 53 50.4          25.9 y      T09 (LxKIt30s0000CLbj010000003) has been placed in the Isolated Tracklet File (ITF).",
+          "submission_block_id": "2026-11-21T20:10:05.054_0000CLbj_01",
+          "submission_id": "2026-11-21T20:10:05.054_0000CLbj"
+        }
+      ]
+    }
+  ],
+  "malformed": [],
+  "not_found": []
+}
