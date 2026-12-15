@@ -14,7 +14,7 @@ Can three short trails from July 2015 explain a moving point in Subaru images fr
 
 COIAS contributors reported ten positions under **H493018, H493019 and H497339**. I propose that the three sequences belong to one object. I measured 25 additional positions on seven nights in the Subaru archive. OpenAI Codex assisted with searches, software, analysis and writing.
 
-The [Minor Planet Center](identity/current.json) still listed the original reports as isolated on December 14. I found [no matching published orbit](REVIEW.md#check-prior-reports). I have not submitted the additional measurements. Another team may already know the object. Subaru 64 is a working label.
+The [Minor Planet Center](identity/current.json) still listed the original reports as isolated on December 14. I found [no matching published orbit](REVIEW.md#check-prior-reports). On December 15, 2026 at 00:10 UTC, the MPC acknowledged receipt of my 25 additional measurements under BH64HSC (station T09). I requested review of the proposed linkage. Confirmation and discovery credit remain open. Another team may already know the object. Subaru 64 is a working label.
 
 ## Which observations carry the result?
 
