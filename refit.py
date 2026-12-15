@@ -27,6 +27,7 @@ def jac(q):
 from verify import future, dt_future, future_obs
 
 forecasts = []
+held_directions = np.full_like(unit, np.nan)
 for year in ("all", "2014", "2015", "2016", "2017"):
     hold = np.array([r["utc"].startswith(year) for r in rows])
     fit = least_squares(
@@ -37,6 +38,7 @@ for year in ("all", "2014", "2015", "2016", "2017"):
         ftol=1e-7,
     )
     assert fit.success
+    held_directions[hold] = directions(initial + fit.x * scale)[hold]
     error = residual(fit.x)[hold if hold.any() else ~hold]
     rms = np.sqrt(np.mean(np.sum(error**2, axis=1)))
     print(year, round(rms, 4), flush=True)

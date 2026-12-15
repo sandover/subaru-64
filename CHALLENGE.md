@@ -1,0 +1,39 @@
+# Can stationary light explain the proposed returns?
+
+**Motion stands out on several nights. June 24, 2017 and August 8, 2015 are much less decisive.** All tests below are retrospective. They use the same images that helped select the association. No additional date enters the fit.
+
+## Predict a whole year, then measure the light
+
+Run `python season_tests.py` from the repository root. This runs the orbit checks, refits the other three years and samples the [saved Subaru sky maps](data/sky.npz) at the omitted year's predicted locations. The full fit supplies the starting state. The measured centers register the maps. There is no adjustment to the location in the [first test](data/season-tests.csv).
+
+For each night take the median of the smoothed intensity scores defined in [the review](REVIEW.md). Compare the predicted sequence to 160 parallel translations on the same nine-pixel grid as the original controls, to each point held still, to the mean position held still, and to every rearrangement of the times. Require finite samples in every frame. Count ties against the proposed track. The scores are in units of local background scatter. They cannot be read as Gaussian significances.
+
+Nine nights have usable samples. On each, the prediction beats the reverse order and the best of those fixed points. On September 22, 2014, one of 719 other orders ties or beats the prediction. The original [timing test](timing.py) instead sums scores at fitted positions. The two rankings answer different questions. July 23 is masked.
+
+### Give both models room to move
+
+A stationary source could lie between samples. In a [second test](contrast.py), chosen after inspecting the first, optimize a common two-dimensional offset separately for each model over a seven-by-seven pixel grid (±0.504″ per axis). Center the stationary grid at the nightly mean forecast. Apply exactly the same optimization at each translated control. Drop comparisons with any missing grid sample. The [results](data/contrast.csv) include all ten nights.
+
+| UTC night | Moving | Stationary | Controls with as large a moving advantage |
+|---|---:|---:|---:|
+| 2014 Oct 1 | 3.06 | 1.84 | 0/139 |
+| 2015 Aug 8 | 3.90 | 3.72 | 42/140 |
+| 2016 Aug 1 | 3.50 | 0.72 | 0/95 |
+| 2017 Jun 24 | 4.74 | 4.61 | 40/156 |
+| 2017 Jun 27 | 5.44 | 5.00 | 10/160 |
+
+The June pairs have little motion within a night. A close tie on one night does not address the larger displacement between nights. Compare the [June search](other/june.json), [2014 measurements](other/verify14.json), [2017 measurements](other/verify17.json) and [alternate reductions](other/alternates.json). These are saved intermediate results. Repeated reductions share photons. For both tests, neighboring offsets share pixels, some nights share reference data and the original search considered many possible paths. These ranks give no global false-positive probability. An end-to-end replay on unrelated fields and independent astrometry would address different risks.
+
+## A different telescope in November 2015
+
+ESO VST OmegaCAM, program 096.B-0501(B), observed DEEP2328. Five r images on November 7 give **3.78** at the four-season prediction versus **3.13** at its fixed mean. Five of 225 translated moving paths score at least as high. The alternating subsets score 3.22 and 2.05. The previous night's single i pilot gives 0.89. The motion spans only about 0.57″. The images do not establish another night. An [earlier exploratory search](other/orbit-stack.json) used these same images.
+
+Run `python omega.py` to recompute the Paranal predictions and combine [saved flux samples](other/samples.json). For a full replay in a scratch checkout, retrieve the six entries with hashes from [the exposure list](other/omega.json) at `https://dataportal.eso.org/dataPortal/file/{dp_id}`. Name each file with that ID and a FITS suffix. Run `python omega.py DIRECTORY`. The hashes describe the extracted primary header plus compressed CCD 92 extension. Full downloads have different hashes.
+
+The code registers CCD 92 to the supplied [Pan-STARRS reference stars](other/stars.csv), estimates stellar widths, subtracts a broad Gaussian smooth from a narrower one and calibrates with stars. It uses raw images without a full instrument reduction. At each prediction, sample 45 angles at radii 30, 46, 61, 79 and 103 pixels. Subtract the median and weight by inverse variance from the scaled median absolute deviation. The reported score divides the weighted sum by the square root of the sum of weights. For the i pilot the fixed comparison uses the next night's mean location. Further tests include the other 13 listed exposures and an independent calibrated reduction. [ESO archive](https://archive.eso.org/) · [Pan-STARRS](https://catalogs.mast.stsci.edu/panstarrs/)
+
+## Coverage without a recovery
+
+* [DECam candidates](other/decam.json) include 56 pointings within 1.21° among 102,654 screened exposures and eleven additional i-band checks. Run `python decam.py` to apply [saved detector geometry](other/wcs.json.gz) to the saved forecasts. [Positive margins](other/detectors.csv) indicate nominal coverage only. For original headers use `https://astroarchive.noirlab.edu/api/header/{md5}/?format=json`. Exposure 476913 covers the path on N10 and 577360 on N7. Neither has a pixel test here. The request for 477707 timed out. Forty-three of the 67 lack a header check. Three saved pixel checks appear under `pixels`.
+* The eleven additional exposures have eight nominal intersections. The best individual header estimate is i ≈ 23.21, brighter than the original i = 24.8–25.4 reports. The approximation assumes white noise and a circular Gaussian. See the supplemental NOIRLab queries for [2012](other/noirlab-deep-2012-query.json), [2026](other/noirlab-query.json), and shorter exposures [west](other/noirlab-short-query.json) and [east](other/noirlab-short-east-query.json). [NOIRLab archive](https://astroarchive.noirlab.edu/api/docs/)
+* [Pointing inventory](other/four-season.json) records additional screens including Hubble, Webb and Roman. A 2026 CFHT MegaPrime pilot found no overlap in 357 mosaic footprints. These are coverage checks only. They cannot rule out other archives, unpublished identifications or an additional detection elsewhere.

@@ -1,0 +1,219 @@
+{
+  "datasets": [
+    {
+      "dp_id": "OMEGA.2015-11-06T01:07:07.689",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.046616767",
+      "ra": "352.0",
+      "dec": "0.0",
+      "exposure": "250.0",
+      "filter_path": "u_SDSS",
+      "midpoint_utc": "2015-11-06T01:09:12.689"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:12:02.769",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.050032053",
+      "ra": "352.00680888",
+      "dec": "0.02347",
+      "exposure": "250.0",
+      "filter_path": "u_SDSS",
+      "midpoint_utc": "2015-11-06T01:14:07.769"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:17:00.290",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.053475581",
+      "ra": "352.01375694",
+      "dec": "0.04708",
+      "exposure": "250.0",
+      "filter_path": "u_SDSS",
+      "midpoint_utc": "2015-11-06T01:19:05.290"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:21:54.861",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.056884964",
+      "ra": "351.99291305",
+      "dec": "-0.02375",
+      "exposure": "250.0",
+      "filter_path": "u_SDSS",
+      "midpoint_utc": "2015-11-06T01:23:59.861"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:32:16.642",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.064081511",
+      "ra": "352.0",
+      "dec": "0.0",
+      "exposure": "240.0",
+      "filter_path": "i_SDSS",
+      "midpoint_utc": "2015-11-06T01:34:16.643",
+      "sha256": "883aab58c4bc364878b7e071bf72a0ece5dd93b2c6a92ed1fa68b4d9a1529c9c"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:37:01.753",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.067381404",
+      "ra": "352.00694805",
+      "dec": "0.02361",
+      "exposure": "240.0",
+      "filter_path": "i_SDSS",
+      "midpoint_utc": "2015-11-06T01:39:01.753"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:41:46.594",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.070678172",
+      "ra": "352.01389611",
+      "dec": "0.04722",
+      "exposure": "240.0",
+      "filter_path": "i_SDSS",
+      "midpoint_utc": "2015-11-06T01:43:46.594"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:46:31.754",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.073978643",
+      "ra": "351.99305194",
+      "dec": "-0.02361",
+      "exposure": "240.0",
+      "filter_path": "i_SDSS",
+      "midpoint_utc": "2015-11-06T01:48:31.755"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T01:51:16.595",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.077275411",
+      "ra": "351.98610388",
+      "dec": "-0.04722",
+      "exposure": "240.0",
+      "filter_path": "i_SDSS",
+      "midpoint_utc": "2015-11-06T01:53:16.596"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T02:04:51.118",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.086702751",
+      "ra": "352.0",
+      "dec": "0.0",
+      "exposure": "180.0",
+      "filter_path": "g_SDSS",
+      "midpoint_utc": "2015-11-06T02:06:21.118"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T02:08:35.758",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.089302758",
+      "ra": "352.00694805",
+      "dec": "0.02361",
+      "exposure": "180.0",
+      "filter_path": "g_SDSS",
+      "midpoint_utc": "2015-11-06T02:10:05.758"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T02:12:20.769",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.091907047",
+      "ra": "352.01389611",
+      "dec": "0.04722",
+      "exposure": "180.0",
+      "filter_path": "g_SDSS",
+      "midpoint_utc": "2015-11-06T02:13:50.769"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T02:16:05.760",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.094511105",
+      "ra": "351.99305194",
+      "dec": "-0.02361",
+      "exposure": "180.0",
+      "filter_path": "g_SDSS",
+      "midpoint_utc": "2015-11-06T02:17:35.759"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-06T02:19:50.600",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57332.097113426",
+      "ra": "351.98610388",
+      "dec": "-0.04722",
+      "exposure": "180.0",
+      "filter_path": "g_SDSS",
+      "midpoint_utc": "2015-11-06T02:21:20.600"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-07T00:42:03.599",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57333.029208324",
+      "ra": "352.0",
+      "dec": "0.0",
+      "exposure": "360.0",
+      "filter_path": "r_SDSS",
+      "midpoint_utc": "2015-11-07T00:45:03.599",
+      "sha256": "eacc6086baa967181ea7418c8d1a7de12c4c2fe6bd75c57403584a80286864e5"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-07T00:48:48.920",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57333.03389954",
+      "ra": "352.00694805",
+      "dec": "0.02361",
+      "exposure": "360.0",
+      "filter_path": "r_SDSS",
+      "midpoint_utc": "2015-11-07T00:51:48.920",
+      "sha256": "43388618550300ca10fc11cd7890b51815ab6b3e2ee3200377b32b162d8f71a0"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-07T00:55:33.921",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57333.038587052",
+      "ra": "352.01389611",
+      "dec": "0.04722",
+      "exposure": "360.0",
+      "filter_path": "r_SDSS",
+      "midpoint_utc": "2015-11-07T00:58:33.921",
+      "sha256": "743f767884ad03182eebe6308154a6af964c0dee38c3d5cc2580406be129100c"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-07T01:02:18.912",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57333.043274448",
+      "ra": "351.99305194",
+      "dec": "-0.02361",
+      "exposure": "360.0",
+      "filter_path": "r_SDSS",
+      "midpoint_utc": "2015-11-07T01:05:18.912",
+      "sha256": "cee2be4ee2bbe51b26d78a4d34fbccfdc8b686cdac7d49d7254e614787a51922"
+    },
+    {
+      "dp_id": "OMEGA.2015-11-07T01:09:03.763",
+      "instrument": "OMEGACAM",
+      "telescope": "ESO-VST",
+      "mjd_obs": "57333.047960225",
+      "ra": "351.98610388",
+      "dec": "-0.04722",
+      "exposure": "360.0",
+      "filter_path": "r_SDSS",
+      "midpoint_utc": "2015-11-07T01:12:03.763",
+      "sha256": "db9ff410cc5716176f2cf371eb5a92259e9bf8441e910cb0a2df0e6425cde0ad"
+    }
+  ]
+}

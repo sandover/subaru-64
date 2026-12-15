@@ -15,5 +15,7 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python verify.py
       - run: python measure.py --check --controls > replay.csv
-      - run: python refit.py
+      - run: python season_tests.py && git diff --exit-code data/season-tests.csv data/contrast.csv
+      - run: python omega.py
+      - run: python decam.py && git diff --exit-code other/detectors.csv
       - run: python gallery.py && git diff --exit-code data/controls.csv

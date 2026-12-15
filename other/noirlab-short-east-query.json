@@ -1,0 +1,49 @@
+{
+  "outfields": [
+    "EXPNUM",
+    "DATE-OBS",
+    "caldat",
+    "ra_center",
+    "dec_center",
+    "ifilter",
+    "exposure",
+    "proposal",
+    "archive_filename",
+    "md5sum",
+    "FWHM"
+  ],
+  "search": [
+    [
+      "caldat",
+      "2012-01-01",
+      "2025-12-31"
+    ],
+    [
+      "instrument",
+      "decam"
+    ],
+    [
+      "proc_type",
+      "instcal"
+    ],
+    [
+      "prod_type",
+      "image"
+    ],
+    [
+      "exposure",
+      90,
+      299.999
+    ],
+    [
+      "ra_center",
+      0,
+      25
+    ],
+    [
+      "dec_center",
+      -15,
+      18
+    ]
+  ]
+}

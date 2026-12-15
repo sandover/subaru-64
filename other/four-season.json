@@ -1,0 +1,3384 @@
+{
+  "HST.csv": {
+    "rows": 8911,
+    "valid": 8911,
+    "min_deg": 0.20442439066605655,
+    "limit": 0.18,
+    "matches": [],
+    "sha256": "c5bc1b75d90c91b80a9e51ec5ddc9b1344381c3fee641bc2cfaae92ec1d6c9ed"
+  },
+  "JWST.csv": {
+    "rows": 1312,
+    "valid": 1312,
+    "min_deg": 1.2873060280183533,
+    "limit": 0.18,
+    "matches": [],
+    "sha256": "8689d28008cb119e23d02c3167f6eab5048a4b2bac9b4094b937a9ffb3a2c6e4"
+  },
+  "eso.csv": {
+    "rows": 4740,
+    "valid": 4740,
+    "min_deg": 0.1643178866376183,
+    "limit": 1.1,
+    "matches": [
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:07:07.689",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.046616767",
+          "ra": "352.0",
+          "dec": "0.0",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.42302683672068253
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:12:02.769",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.050032053",
+          "ra": "352.00680888",
+          "dec": "0.02347",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.40133347010109827
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:17:00.290",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.053475581",
+          "ra": "352.01375694",
+          "dec": "0.04708",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.3798706178047544
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:21:54.861",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.056884964",
+          "ra": "351.99291305",
+          "dec": "-0.02375",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.44521188766521996
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:32:16.642",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.064081511",
+          "ra": "352.0",
+          "dec": "0.0",
+          "exposure": "240.0",
+          "filter_path": "i_SDSS"
+        },
+        "sep_deg": 0.42300311975839167
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:37:01.753",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.067381404",
+          "ra": "352.00694805",
+          "dec": "0.02361",
+          "exposure": "240.0",
+          "filter_path": "i_SDSS"
+        },
+        "sep_deg": 0.4011826846812752
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:41:46.594",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.070678172",
+          "ra": "352.01389611",
+          "dec": "0.04722",
+          "exposure": "240.0",
+          "filter_path": "i_SDSS"
+        },
+        "sep_deg": 0.37973005538790067
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:46:31.754",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.073978643",
+          "ra": "351.99305194",
+          "dec": "-0.02361",
+          "exposure": "240.0",
+          "filter_path": "i_SDSS"
+        },
+        "sep_deg": 0.44506971172858856
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T01:51:16.595",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.077275411",
+          "ra": "351.98610388",
+          "dec": "-0.04722",
+          "exposure": "240.0",
+          "filter_path": "i_SDSS"
+        },
+        "sep_deg": 0.4673844234304119
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T02:04:51.118",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.086702751",
+          "ra": "352.0",
+          "dec": "0.0",
+          "exposure": "180.0",
+          "filter_path": "g_SDSS"
+        },
+        "sep_deg": 0.42293208529064535
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T02:08:35.758",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.089302758",
+          "ra": "352.00694805",
+          "dec": "0.02361",
+          "exposure": "180.0",
+          "filter_path": "g_SDSS"
+        },
+        "sep_deg": 0.40113986681769864
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T02:12:20.769",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.091907047",
+          "ra": "352.01389611",
+          "dec": "0.04722",
+          "exposure": "180.0",
+          "filter_path": "g_SDSS"
+        },
+        "sep_deg": 0.37969231006651766
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T02:16:05.760",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.094511105",
+          "ra": "351.99305194",
+          "dec": "-0.02361",
+          "exposure": "180.0",
+          "filter_path": "g_SDSS"
+        },
+        "sep_deg": 0.4450183325921148
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-06T02:19:50.600",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57332.097113426",
+          "ra": "351.98610388",
+          "dec": "-0.04722",
+          "exposure": "180.0",
+          "filter_path": "g_SDSS"
+        },
+        "sep_deg": 0.4673294511040392
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-07T00:42:03.599",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57333.029208324",
+          "ra": "352.0",
+          "dec": "0.0",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.42079342870953457
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-07T00:48:48.920",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57333.03389954",
+          "ra": "352.00694805",
+          "dec": "0.02361",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.3992156614016227
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-07T00:55:33.921",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57333.038587052",
+          "ra": "352.01389611",
+          "dec": "0.04722",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.37799174405681507
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-07T01:02:18.912",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57333.043274448",
+          "ra": "351.99305194",
+          "dec": "-0.02361",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.4426638787704012
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2015-11-07T01:09:03.763",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57333.047960225",
+          "ra": "351.98610388",
+          "dec": "-0.04722",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.46480251658176974
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:07:49.574",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.13043488",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0163313780608647
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:10:21.771",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.13219642",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0163313780608647
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:13:39.344",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.13448315",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0163313780608647
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:16:56.847",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.13676906",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0164679544660618
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:20:16.833",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.13908371",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0164679544660618
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:23:37.043",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.14140096",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0164679544660618
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:26:57.338",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.14371919",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0164679544660618
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:30:17.873",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.1460402",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0166045281957186
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:33:38.288",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.14835981",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0166045281957186
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:36:55.877",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.15064672",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0166045281957186
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:40:14.663",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.15294749",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0166045281957186
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:43:41.357",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.15533978",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.016741099243844
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:46:59.044",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.15762782",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.016741099243844
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:50:17.657",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.15992659",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.016741099243844
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:53:36.270",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.16222535",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.016741099243844
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T03:56:53.842",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.16451206",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.016741099243844
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T04:00:12.571",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.16681216",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0168776676045093
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T04:04:00.543",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.16945073",
+          "ra": "353.75279888",
+          "dec": "1.60597",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0168776676045093
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T04:10:25.357",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.17390459",
+          "ra": "353.76113611",
+          "dec": "1.6143",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0285720468416726
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T04:12:45.730",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.17552928",
+          "ra": "353.76113611",
+          "dec": "1.61707",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.030418771043853
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T00:26:22.927",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.01832091",
+          "ra": "352.03637111",
+          "dec": "0.18378",
+          "exposure": "34.507",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.2761769404480328
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T00:29:09.651",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.02025059",
+          "ra": "352.03600305",
+          "dec": "0.18377",
+          "exposure": "60.004",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.27587821648001903
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T00:31:44.459",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.02204235",
+          "ra": "352.03571388",
+          "dec": "0.18376",
+          "exposure": "60.022",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.27564484606919026
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T00:47:05.779",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.03270577",
+          "ra": "352.03907611",
+          "dec": "0.18366",
+          "exposure": "399.008",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.27847016764468596
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T00:54:28.918",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.0378347",
+          "ra": "352.03977388",
+          "dec": "0.18902",
+          "exposure": "399.002",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.27608628166216637
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T01:01:56.668",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.04301699",
+          "ra": "352.04373888",
+          "dec": "0.18001",
+          "exposure": "398.922",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.2843612872799441
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-14T01:09:24.427",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57370.04819939",
+          "ra": "352.03451",
+          "dec": "0.18113",
+          "exposure": "399.009",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.2761008535077212
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-17T01:01:40.591",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57373.04283092",
+          "ra": "351.55263194",
+          "dec": "0.12888",
+          "exposure": "399.02",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.33609788611861957
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-17T01:09:10.572",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57373.04803903",
+          "ra": "351.55341388",
+          "dec": "0.13415",
+          "exposure": "398.896",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.3322290680283144
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-17T01:16:41.684",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57373.05326023",
+          "ra": "351.55733388",
+          "dec": "0.12523",
+          "exposure": "399.024",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.3347916547767864
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-12-17T01:24:15.066",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57373.05850771",
+          "ra": "351.54812",
+          "dec": "0.12622",
+          "exposure": "399.006",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.34132662409985787
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:29:22.171",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35372883",
+          "ra": "354.075",
+          "dec": "2.14",
+          "exposure": "119.99",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0002416939673846
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:29:22.172",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35372883",
+          "ra": "354.075",
+          "dec": "2.14",
+          "exposure": "119.99",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0002416939673846
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:31:57.353",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35552492",
+          "ra": "354.077335",
+          "dec": "2.13725",
+          "exposure": "119.991",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.998369814307666
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:31:57.354",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35552492",
+          "ra": "354.077335",
+          "dec": "2.13725",
+          "exposure": "119.991",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.998369814307666
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:34:31.594",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35731012",
+          "ra": "354.07655694",
+          "dec": "2.13944",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0001728763344653
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:34:31.595",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35731012",
+          "ra": "354.07655694",
+          "dec": "2.13944",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0001728763344653
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:37:04.795",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35908328",
+          "ra": "354.07461111",
+          "dec": "2.14081",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0008168828529171
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:37:04.796",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.35908328",
+          "ra": "354.07461111",
+          "dec": "2.14081",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0008168828529171
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:39:38.816",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36086593",
+          "ra": "354.073165",
+          "dec": "2.14053",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.000073816459082
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:39:38.817",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36086593",
+          "ra": "354.073165",
+          "dec": "2.14053",
+          "exposure": "119.999",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.000073816459082
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:42:12.849",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36264871",
+          "ra": "354.07589",
+          "dec": "2.14375",
+          "exposure": "119.985",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0040142331377884
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:42:12.850",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36264871",
+          "ra": "354.07589",
+          "dec": "2.14375",
+          "exposure": "119.985",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0040142331377884
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:44:46.839",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36443101",
+          "ra": "354.07433194",
+          "dec": "2.13658",
+          "exposure": "119.988",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9967351507019517
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:44:46.840",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36443101",
+          "ra": "354.07433194",
+          "dec": "2.13658",
+          "exposure": "119.988",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9967351507019517
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:49:33.841",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36775279",
+          "ra": "354.07341611",
+          "dec": "2.14256",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0020130297542322
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:49:33.842",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36775279",
+          "ra": "354.07341611",
+          "dec": "2.14256",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.0020130297542322
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:52:08.832",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36954667",
+          "ra": "354.077335",
+          "dec": "2.13992",
+          "exposure": "119.98",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.000825557019066
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-05-25T08:52:08.833",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57533.36954667",
+          "ra": "354.077335",
+          "dec": "2.13992",
+          "exposure": "119.98",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 1.000825557019066
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-09-12T04:27:06.981",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57277.18549747",
+          "ra": "353.37692",
+          "dec": "-0.01977",
+          "exposure": "114.907",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 1.0893887652405152
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-11-30T01:19:06.834",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57356.05494021",
+          "ra": "352.03903888",
+          "dec": "0.18399",
+          "exposure": "144.904",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.28438495238072464
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-11-30T01:22:13.666",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57356.05710261",
+          "ra": "352.03954805",
+          "dec": "0.18926",
+          "exposure": "144.924",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.2817602723632132
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-11-30T01:25:27.689",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57356.05934825",
+          "ra": "352.04343194",
+          "dec": "0.18062",
+          "exposure": "144.91",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.28992512222764455
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2015-11-30T01:28:35.220",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "57356.06151875",
+          "ra": "352.03350694",
+          "dec": "0.18189",
+          "exposure": "144.903",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.2811734654150187
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2014-07-01T08:01:45.928",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56839.33455935",
+          "ra": "353.36645",
+          "dec": "-0.02201",
+          "exposure": "114.91",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.9218122060173771
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2014-07-01T08:05:06.905",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56839.33688547",
+          "ra": "353.36694",
+          "dec": "-0.0167",
+          "exposure": "114.911",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.9189239813295619
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2014-07-01T08:08:28.252",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56839.33921588",
+          "ra": "353.37089694",
+          "dec": "-0.02531",
+          "exposure": "114.9",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.9273691342443574
+      },
+      {
+        "row": {
+          "dp_id": "GROND.2014-07-01T08:11:42.596",
+          "instrument": "GROND",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56839.34146523",
+          "ra": "353.36101",
+          "dec": "-0.02408",
+          "exposure": "114.92",
+          "filter_path": "g,r,i,z"
+        },
+        "sep_deg": 0.9188787492727862
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2015-08-01T07:32:54.850",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57235.31452373",
+          "ra": "353.75249",
+          "dec": "1.60542",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0128361025416421
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2015-08-01T07:36:06.136",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57235.31673769",
+          "ra": "353.75249",
+          "dec": "1.60542",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.012920065903906
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:32:39.137",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06434186",
+          "ra": "352.14303694",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.737246047806572
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:33:40.566",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06505285",
+          "ra": "352.14859194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.7406343870402231
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:34:51.872",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06587815",
+          "ra": "352.14302888",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.6516743810046711
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:35:55.304",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06661232",
+          "ra": "352.14858305",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.6547518455854094
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:37:02.588",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06739106",
+          "ra": "352.14303805",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.5679992742145803
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:38:05.064",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06811417",
+          "ra": "352.14859194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.5706270458329601
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:39:11.553",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06888372",
+          "ra": "352.32620805",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.5153747111469037
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:40:15.351",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.06962212",
+          "ra": "352.33176194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.5202285033762367
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:41:23.084",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07040606",
+          "ra": "352.32621694",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.6063507814273044
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:42:26.277",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07113746",
+          "ra": "352.33177111",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.6113236790478143
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:43:33.211",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07191216",
+          "ra": "352.32620805",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.6974965142085133
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:44:35.982",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07263868",
+          "ra": "352.33176194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "J"
+        },
+        "sep_deg": 0.7025390859033042
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:46:55.147",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07424939",
+          "ra": "352.14479611",
+          "dec": "0.01251",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7356848128453881
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:47:56.753",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07496242",
+          "ra": "352.14960805",
+          "dec": "0.00973",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7367203183198568
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:49:01.083",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07570698",
+          "ra": "352.14683305",
+          "dec": "0.00492",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7421621163573867
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:50:02.860",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07642199",
+          "ra": "352.14202111",
+          "dec": "0.0077",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7411341950720256
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:51:09.962",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07719863",
+          "ra": "352.14478805",
+          "dec": "0.10409",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6500621043010465
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:52:12.812",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07792607",
+          "ra": "352.14959611",
+          "dec": "0.10132",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6508348037760711
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:53:16.125",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07865885",
+          "ra": "352.14682111",
+          "dec": "0.09651",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6563304845244828
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:54:17.466",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.07936882",
+          "ra": "352.14201194",
+          "dec": "0.09928",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.655564712162053
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:55:24.902",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08014933",
+          "ra": "352.1448",
+          "dec": "0.19568",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.566303613556029
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:56:29.439",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08089629",
+          "ra": "352.14960805",
+          "dec": "0.1929",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.5667521391820016
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:57:29.990",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08159711",
+          "ra": "352.14682888",
+          "dec": "0.18809",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.572287270033684
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:58:31.860",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.0823132",
+          "ra": "352.14202111",
+          "dec": "0.19087",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.5718429488427785
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T01:59:41.708",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08312162",
+          "ra": "352.32797111",
+          "dec": "0.19568",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.5141351156376359
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:00:42.485",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08382506",
+          "ra": "352.33277888",
+          "dec": "0.1929",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.516337590198049
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:01:44.187",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.0845392",
+          "ra": "352.33000388",
+          "dec": "0.18809",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.5214312912897341
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:02:45.844",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08525282",
+          "ra": "352.32519194",
+          "dec": "0.19087",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.5192399074585214
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:03:53.781",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08603913",
+          "ra": "352.32797888",
+          "dec": "0.10409",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6051407986640106
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:04:55.776",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08675667",
+          "ra": "352.33278694",
+          "dec": "0.10132",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6074225462884557
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:07:14.434",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08836151",
+          "ra": "352.33001305",
+          "dec": "0.09651",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6124776962940731
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:08:16.070",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08907488",
+          "ra": "352.32520388",
+          "dec": "0.09928",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6102149916459098
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:09:25.620",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.08987986",
+          "ra": "352.32797111",
+          "dec": "0.01251",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6962992388606194
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:10:27.839",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09059999",
+          "ra": "352.33277888",
+          "dec": "0.00973",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.6986563022571671
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:11:28.948",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09130727",
+          "ra": "352.33",
+          "dec": "0.00492",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7036825627599449
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:12:30.711",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09202212",
+          "ra": "352.32519194",
+          "dec": "0.0077",
+          "exposure": "50.0",
+          "filter_path": "Y"
+        },
+        "sep_deg": 0.7013424021735772
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:14:47.588",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09360634",
+          "ra": "352.14479611",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7356617336140056
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:15:56.399",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09440277",
+          "ra": "352.14960805",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7366972598216086
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:17:06.340",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09521227",
+          "ra": "352.14683305",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7421390914285436
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:18:16.845",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.0960283",
+          "ra": "352.14202111",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7411111501010453
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:19:33.924",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09692042",
+          "ra": "352.14478805",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.650038962987214
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:20:45.014",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09774322",
+          "ra": "352.14959611",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6508116766523341
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:21:57.032",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.09857676",
+          "ra": "352.14682111",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6563073552511939
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:23:11.504",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.0994387",
+          "ra": "352.14201194",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6555415690423319
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:24:32.045",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10037089",
+          "ra": "352.1448",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5662804188434313
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:25:45.658",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10122289",
+          "ra": "352.14960805",
+          "dec": "0.1929",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5667289472009008
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:26:54.753",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.1020226",
+          "ra": "352.14682888",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5722640777338758
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:28:09.279",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10288517",
+          "ra": "352.14202111",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.571819754013139
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:29:31.796",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10384023",
+          "ra": "352.32797111",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.514113202380228
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:30:42.372",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10465708",
+          "ra": "352.33277888",
+          "dec": "0.1929",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5163157532616677
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:31:52.172",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10546495",
+          "ra": "352.33000388",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5213985069450064
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:33:02.301",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10627663",
+          "ra": "352.32519194",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.5192179906901151
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:34:22.060",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10719977",
+          "ra": "352.32797888",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6051190556469361
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:35:33.398",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10802544",
+          "ra": "352.33278694",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6074008704040331
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:36:44.745",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10885122",
+          "ra": "352.33001194",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6124560990561742
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:37:54.856",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.10966268",
+          "ra": "352.32520388",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6101932192410695
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:39:14.564",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.11058523",
+          "ra": "352.32797111",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6962776053984733
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:40:23.410",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.11138206",
+          "ra": "352.33277888",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.6986347288335607
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:41:35.983",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.11222203",
+          "ra": "352.33",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7036609611038117
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-05T02:42:44.595",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57727.11301615",
+          "ra": "352.32519194",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Z"
+        },
+        "sep_deg": 0.7013207413321738
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:35:14.322",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02447132",
+          "ra": "352.14581305",
+          "dec": "0.00871",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.7354185224220866
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:36:21.097",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02524418",
+          "ra": "352.14303694",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.7337355959225154
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:37:28.069",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02601932",
+          "ra": "352.14859194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.7371077898874586
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:38:39.078",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02684118",
+          "ra": "352.14580388",
+          "dec": "0.1003",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6498298093843707
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:39:51.528",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02767972",
+          "ra": "352.14302888",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6483173007055462
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:41:04.563",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02852503",
+          "ra": "352.14858305",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6513609358344634
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:42:22.972",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.02943255",
+          "ra": "352.14581305",
+          "dec": "0.19189",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5661144561914387
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:43:33.571",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03024967",
+          "ra": "352.14303805",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5648375249482774
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:44:41.369",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03103436",
+          "ra": "352.14859194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5674229745961415
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:46:00.606",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03195146",
+          "ra": "352.32898805",
+          "dec": "0.19189",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5137326451022077
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:47:11.126",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03276766",
+          "ra": "352.32620805",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5113327170890724
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:48:19.711",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03356147",
+          "ra": "352.33176194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5161618957405115
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:49:34.904",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03443176",
+          "ra": "352.32899611",
+          "dec": "0.1003",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6047383311633214
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:50:44.717",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03523978",
+          "ra": "352.32621694",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6022670152717844
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:51:53.427",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03603504",
+          "ra": "352.33177111",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6072199235858536
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:53:12.461",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03694978",
+          "ra": "352.32898805",
+          "dec": "0.00871",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6958958720244343
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:54:25.495",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03779508",
+          "ra": "352.32620805",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6933847728750272
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:55:31.698",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.03856132",
+          "ra": "352.33176194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6984106363104353
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:57:39.658",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04004234",
+          "ra": "352.14479611",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7321806037088116
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T00:58:57.905",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04094798",
+          "ra": "352.14960805",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7331945984991537
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:00:16.364",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04185607",
+          "ra": "352.14683305",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7386519888654806
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:01:34.448",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04275981",
+          "ra": "352.14202111",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7376454710995676
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:03:02.082",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.0437741",
+          "ra": "352.14478805",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6467111499435046
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:04:20.564",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04468245",
+          "ra": "352.14959611",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6474579671512081
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:05:41.359",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04561758",
+          "ra": "352.14682111",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6529576268026286
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:07:01.227",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04654198",
+          "ra": "352.14201194",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6522176544275963
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:08:30.298",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04757289",
+          "ra": "352.1448",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5631490806706372
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:09:51.343",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04851091",
+          "ra": "352.14960805",
+          "dec": "0.1929",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5635656044951036
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:11:10.670",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.04942905",
+          "ra": "352.14682888",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5691033449570431
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:12:29.171",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05033763",
+          "ra": "352.14202111",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5686907385388025
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:13:56.260",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.0513456",
+          "ra": "352.32797111",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5100924721411557
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:15:13.585",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05224057",
+          "ra": "352.32797111",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5100924721411557
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:16:35.977",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05319418",
+          "ra": "352.33000388",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5173768309690148
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:17:55.664",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05411648",
+          "ra": "352.32519194",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.515217032717557
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:19:22.342",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.0551197",
+          "ra": "352.32797888",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6010679091584349
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:20:40.080",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05601945",
+          "ra": "352.33278694",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.603332798679853
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:22:00.627",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.0569517",
+          "ra": "352.33001194",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6083956022679673
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:23:21.229",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.0578846",
+          "ra": "352.32520388",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6061496611548011
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:24:48.411",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05889365",
+          "ra": "352.32797111",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6921987672154635
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:26:07.132",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.05980477",
+          "ra": "352.33277888",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6945416607959985
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:27:28.734",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.06074924",
+          "ra": "352.33",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6995745005604955
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-11T01:28:46.348",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57733.06164755",
+          "ra": "352.32519194",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.697248529660187
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:35:12.041",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02444492",
+          "ra": "352.14581305",
+          "dec": "0.00871",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.7357643390503833
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:36:17.337",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02520066",
+          "ra": "352.14303694",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.7340979893430324
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:37:24.485",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02597783",
+          "ra": "352.14859194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.737444854046683
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:38:39.104",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02684148",
+          "ra": "352.14580388",
+          "dec": "0.1003",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6503034902335064
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:39:45.345",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02760816",
+          "ra": "352.14302888",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6488055333970449
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:40:52.645",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.0283871",
+          "ra": "352.14858305",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6518201023582154
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:42:07.258",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.02925067",
+          "ra": "352.14581305",
+          "dec": "0.19189",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5667474699915688
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:43:14.684",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03003107",
+          "ra": "352.14303694",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5654878804807444
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:44:22.947",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03082115",
+          "ra": "352.14859194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.56803915354348
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:45:39.013",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03170154",
+          "ra": "352.32898805",
+          "dec": "0.19189",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5135070869518453
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:46:44.805",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03246302",
+          "ra": "352.32620805",
+          "dec": "0.19466",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5111231843968413
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:47:53.753",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03326103",
+          "ra": "352.33176194",
+          "dec": "0.18911",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.5159204943977137
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:49:09.713",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.0341402",
+          "ra": "352.32899611",
+          "dec": "0.1003",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6044628862984123
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:50:14.979",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03489559",
+          "ra": "352.32621694",
+          "dec": "0.10308",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6020076715046062
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:51:22.123",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03567272",
+          "ra": "352.33177111",
+          "dec": "0.09752",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6069340254862202
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:52:37.008",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03653945",
+          "ra": "352.32898805",
+          "dec": "0.00871",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6955864647170984
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:53:42.264",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03729472",
+          "ra": "352.32620805",
+          "dec": "0.01149",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6930868636922624
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:54:52.902",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03811229",
+          "ra": "352.33176194",
+          "dec": "0.00594",
+          "exposure": "50.0",
+          "filter_path": "H"
+        },
+        "sep_deg": 0.6980898456982187
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:57:06.708",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.03966097",
+          "ra": "352.14479611",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7325422158674659
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:58:29.208",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04061583",
+          "ra": "352.14960805",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7335365991832938
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T00:59:47.985",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.0415276",
+          "ra": "352.14683305",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.7389976230367199
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:01:06.577",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04243723",
+          "ra": "352.14202111",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.738010572926389
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:02:31.606",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04342137",
+          "ra": "352.14478694",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.64719894413509
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:03:50.117",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04433006",
+          "ra": "352.14959611",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.647923158890814
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:05:11.625",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04527344",
+          "ra": "352.14682111",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6534299383749697
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:06:31.363",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04619633",
+          "ra": "352.14201194",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6527119894316302
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:07:59.163",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04721253",
+          "ra": "352.1448",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5638024823509438
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:09:20.709",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04815635",
+          "ra": "352.14960805",
+          "dec": "0.1929",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5641936613002437
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:10:42.061",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04909793",
+          "ra": "352.14682888",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.569733349609239
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:11:59.291",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.04999179",
+          "ra": "352.14202111",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5693458371171312
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:13:26.045",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05099589",
+          "ra": "352.32797111",
+          "dec": "0.19568",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.509880457957052
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:14:45.682",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05191761",
+          "ra": "352.33277888",
+          "dec": "0.1929",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.5120358551581168
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:16:05.986",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05284706",
+          "ra": "352.33000388",
+          "dec": "0.18809",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.517149529430423
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:17:27.792",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05379389",
+          "ra": "352.32519194",
+          "dec": "0.19087",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.515016035758339
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:18:55.245",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05480608",
+          "ra": "352.32797888",
+          "dec": "0.10409",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.600807043905345
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:20:14.250",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05572049",
+          "ra": "352.33278694",
+          "dec": "0.10132",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.603049740799861
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:21:32.265",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05662344",
+          "ra": "352.33001194",
+          "dec": "0.09651",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6081224681910253
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:22:50.881",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05753334",
+          "ra": "352.32520388",
+          "dec": "0.09928",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6058986891975728
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:24:19.906",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05856373",
+          "ra": "352.32797111",
+          "dec": "0.01251",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.691900056100455
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:25:39.335",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.05948304",
+          "ra": "352.33277888",
+          "dec": "0.00973",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.6942237254257959
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:26:57.363",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.06038615",
+          "ra": "352.33",
+          "dec": "0.00492",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.699265448822169
+      },
+      {
+        "row": {
+          "dp_id": "VCAM.2016-12-13T01:28:16.778",
+          "instrument": "VIRCAM",
+          "telescope": "VISTA",
+          "mjd_obs": "57735.0613053",
+          "ra": "352.32519194",
+          "dec": "0.0077",
+          "exposure": "60.0",
+          "filter_path": "Ks"
+        },
+        "sep_deg": 0.696958601097688
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-24T02:35:13.712",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57716.107797589",
+          "ra": "353.0",
+          "dec": "0.0",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.932991319664114
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-24T02:41:58.723",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57716.112485216",
+          "ra": "353.00694694",
+          "dec": "0.02361",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9192800302713763
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T00:38:11.980",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.026527545",
+          "ra": "352.99986111",
+          "dec": "-1.4E-4",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.9333444713326172
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T00:43:07.151",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.029943876",
+          "ra": "353.00680888",
+          "dec": "0.02347",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.9197073089679754
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T00:48:04.842",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.03338937",
+          "ra": "353.01375611",
+          "dec": "0.04708",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.9065328413118718
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T00:53:04.462",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.036857204",
+          "ra": "352.99291388",
+          "dec": "-0.02375",
+          "exposure": "250.0",
+          "filter_path": "u_SDSS"
+        },
+        "sep_deg": 0.9474275422916687
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T01:05:01.754",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.045159191",
+          "ra": "353.0",
+          "dec": "0.0",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9333308287579352
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T01:11:46.155",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.049839759",
+          "ra": "353.00694694",
+          "dec": "0.02361",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9196991109383533
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T01:18:30.996",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.054525418",
+          "ra": "353.013895",
+          "dec": "0.04722",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9065313489305954
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T01:25:16.017",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.059213163",
+          "ra": "352.99305305",
+          "dec": "-0.02361",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9474082648976869
+      },
+      {
+        "row": {
+          "dp_id": "OMEGA.2016-11-25T01:31:59.998",
+          "instrument": "OMEGACAM",
+          "telescope": "ESO-VST",
+          "mjd_obs": "57717.063888868",
+          "ra": "352.986105",
+          "dec": "-0.04722",
+          "exposure": "360.0",
+          "filter_path": "r_SDSS"
+        },
+        "sep_deg": 0.9619055249754033
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:49:37.052",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.40945662",
+          "ra": "354.075",
+          "dec": "2.14",
+          "exposure": "120.01",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9052560828603634
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:49:37.053",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.40945662",
+          "ra": "354.075",
+          "dec": "2.14",
+          "exposure": "120.01",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9052560828603634
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:52:11.952",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41124945",
+          "ra": "354.077335",
+          "dec": "2.13725",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9032523915538911
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:52:11.953",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41124945",
+          "ra": "354.077335",
+          "dec": "2.13725",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9032523915538911
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:54:47.753",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.4130527",
+          "ra": "354.07655694",
+          "dec": "2.13944",
+          "exposure": "119.985",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9051434919957076
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:54:47.754",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.4130527",
+          "ra": "354.07655694",
+          "dec": "2.13944",
+          "exposure": "119.985",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9051434919957076
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:57:22.804",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41484727",
+          "ra": "354.07461111",
+          "dec": "2.14081",
+          "exposure": "120.0",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9059294314165839
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:57:22.805",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41484727",
+          "ra": "354.07461111",
+          "dec": "2.14081",
+          "exposure": "120.0",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9059294314165839
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:59:56.144",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41662204",
+          "ra": "354.073165",
+          "dec": "2.14053",
+          "exposure": "120.018",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9052534106454944
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T09:59:56.145",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41662204",
+          "ra": "354.073165",
+          "dec": "2.14053",
+          "exposure": "120.018",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9052534106454944
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:02:31.874",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41842447",
+          "ra": "354.07589",
+          "dec": "2.14375",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9090922209697835
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:02:31.875",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.41842447",
+          "ra": "354.07589",
+          "dec": "2.14375",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9090922209697835
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:05:07.805",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42022923",
+          "ra": "354.07433194",
+          "dec": "2.13658",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9017698363470203
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:05:07.806",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42022923",
+          "ra": "354.07433194",
+          "dec": "2.13658",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9017698363470203
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:07:43.826",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42203502",
+          "ra": "354.07341611",
+          "dec": "2.14256",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9072754488810717
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:07:43.827",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42203502",
+          "ra": "354.07341611",
+          "dec": "2.14256",
+          "exposure": "119.998",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9072754488810717
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:10:17.136",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42380944",
+          "ra": "354.077335",
+          "dec": "2.13992",
+          "exposure": "120.013",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9058047085903286
+      },
+      {
+        "row": {
+          "dp_id": "FORS2.2016-06-20T10:10:17.137",
+          "instrument": "FORS2",
+          "telescope": "ESO-VLT-U1",
+          "mjd_obs": "57559.42380944",
+          "ra": "354.077335",
+          "dec": "2.13992",
+          "exposure": "120.013",
+          "filter_path": "H_Alpha"
+        },
+        "sep_deg": 0.9058047085903286
+      },
+      {
+        "row": {
+          "dp_id": "WFI.2014-07-26T08:06:41.684",
+          "instrument": "WFI",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56864.33798245",
+          "ra": "352.49673305",
+          "dec": "0.68656",
+          "exposure": "1866.917",
+          "filter_path": "MB#516/16_ESO871"
+        },
+        "sep_deg": 0.1643178866376183
+      },
+      {
+        "row": {
+          "dp_id": "WFI.2014-07-26T08:41:42.026",
+          "instrument": "WFI",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56864.36229197",
+          "ra": "352.49692111",
+          "dec": "0.68694",
+          "exposure": "1866.917",
+          "filter_path": "MB#516/16_ESO871"
+        },
+        "sep_deg": 0.16472878856372306
+      },
+      {
+        "row": {
+          "dp_id": "WFI.2014-08-01T05:24:17.455",
+          "instrument": "WFI",
+          "telescope": "MPI-2.2",
+          "mjd_obs": "56870.22520203",
+          "ra": "352.49656805",
+          "dec": "0.68681",
+          "exposure": "1866.917",
+          "filter_path": "MB#516/16_ESO871"
+        },
+        "sep_deg": 0.18545960606906217
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2016-09-26T04:15:07.439",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57657.17716943",
+          "ra": "353.75835694",
+          "dec": "1.6143",
+          "exposure": "64.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 1.0265235045027183
+      },
+      {
+        "row": {
+          "dp_id": "SPHER.2015-09-25T02:51:08.789",
+          "instrument": "SPHERE",
+          "telescope": "ESO-VLT-U3",
+          "mjd_obs": "57290.11885172",
+          "ra": "351.73298805",
+          "dec": "1.25515",
+          "exposure": "32.0",
+          "filter_path": "B_H,D_H23"
+        },
+        "sep_deg": 0.9054609717923988
+      }
+    ],
+    "sha256": "2f0057a0f147c71f6214784a93abcf02fb9c228f1f087303db6cc20f2e2d441d"
+  },
+  "roman-handles-a.csv": {
+    "rows": 99209,
+    "valid": 99209,
+    "min_deg": 24.133166564801986,
+    "limit": 0.18,
+    "matches": [],
+    "sha256": "b26f4983583dc343ca8850f7da69eec3518edc151eda98f957cc345f28b96242"
+  },
+  "roman-handles-b.csv": {
+    "rows": 139698,
+    "valid": 139698,
+    "min_deg": 4.623082074761608,
+    "limit": 0.18,
+    "matches": [],
+    "sha256": "13139eea7c3148550f41aa44c0a1181392319c3abd9607009d588f1f1cfdc5b4"
+  }
+}
