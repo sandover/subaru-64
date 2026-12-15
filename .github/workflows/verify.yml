@@ -21,3 +21,5 @@ jobs:
       - run: python sequence.py && python flux.py
       - run: python decam.py && git diff --exit-code other/detectors.csv
       - run: python gallery.py && git diff --exit-code data/controls.csv
+      - run: python forecasts.py && python replay.py && python compare.py && python testwide.py
+        working-directory: extension

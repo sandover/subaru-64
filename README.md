@@ -60,6 +60,10 @@ python refit.py
 
 Allow about a minute after setup. Expect 35 positions, 0.1519″ RMS when checking the saved orbit, and 0.1517″ after the new fit. [Rebuild the figures and inspect the input data](REVIEW.md). If you find an earlier identification or a discrepancy, please open an issue with the visit or report IDs.
 
+## Could a different camera extend the arc?
+
+[Checks in Chile, 2013–2016](extension/README.md) add 28 new image measurements and a wider test of light in OmegaCAM images. No independent date survives. The WFI analysis includes a correction to an early forecast. The Subaru fit and filing are unchanged.
+
 ## Credit and reuse
 
 Please [cite Brandon Harvey](CITATION.cff) for the proposed linkage and additional measurements, COIAS contributors for the ten original positions, and the [HSC survey](https://doi.org/10.1093/pasj/psab122) for the observations. The National Astronomical Observatory of Japan operates Subaru Telescope on Maunakea. I acknowledge the cultural significance of Maunakea to the Native Hawaiian community.

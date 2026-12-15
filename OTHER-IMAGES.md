@@ -2,6 +2,8 @@
 
 **No date here qualifies.** At the predicted position, the light in the 2024 DECam sequence scores almost exactly as well at a stationary point. The 2015 OmegaCAM r images show a modest excess that cannot establish motion. Treat both as searches with inadequate evidence. No position from these images enters the orbit or the submission.
 
+[Subsequent checks](extension/README.md) include additional 2013 and 2016 DECam exposures, WFI in 2014 and a wider test of the OmegaCAM field.
+
 ## Blanco DECam
 
 [Detector intersections](other/detectors.csv) · [Forecasts and archive keys](other/decam.json) · [Measured fluxes and controls](other/flux.json)

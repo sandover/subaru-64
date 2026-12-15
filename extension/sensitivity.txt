@@ -1,0 +1,8 @@
+august nominal 0.05117362867556741 max offset 3.562348626447705
+24.8 quantiles [0.19984952 0.47492631 0.8063693 ] above best control 1 432
+25 quantiles [0.11582171 0.39135846 0.72272978] above best control 1 432
+25.4 quantiles [-0.01220264  0.26403491  0.59531932] above best control 1 432
+early nominal 0.46463926564607316 max offset 3.4902232496583316
+24.8 quantiles [-0.51484484  1.365138    1.98665416] above best control 2 432
+25 quantiles [-0.73500107  1.13594687  1.77374974] above best control 1 432
+25.4 quantiles [-1.06411711  0.7837392   1.42217246] above best control 1 432
