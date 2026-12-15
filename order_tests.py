@@ -32,10 +32,22 @@ def rank(date, width):
                      *(round(float(v),3) for v in [scores[0],scores[-1],fixed])]
 
 
-with open("data/orders.csv","w") as stream:
-    out = csv.writer(stream,lineterminator="\n")
-    out.writerow(["utc","radius_px","valid_offsets","other_orders","as_high",
-                  "chronological","reversed","fixed"])
-    for date in sorted({r["utc"][:10] for r in rows}):
-        for width in [3,9,18]:
-            out.writerow(rank(date,width))
+import sys
+output = [["utc","radius_px","valid_offsets","other_orders","as_high",
+           "chronological","reversed","fixed"]]
+for date in sorted({r["utc"][:10] for r in rows}):
+    for width in [3,9,18]:
+        output.append(rank(date,width))
+
+if "--check" in sys.argv:
+    with open("data/orders.csv") as stream:
+        for row, expected in zip(output,csv.reader(stream),strict=True):
+            assert list(map(str,row[:5])) == expected[:5]
+            if row[5] in ("chronological",""):
+                assert row[5:] == expected[5:]
+            else:
+                np.testing.assert_allclose(row[5:],np.array(expected[5:],float),
+                                           atol=.00101,rtol=0)
+else:
+    with open("data/orders.csv","w") as stream:
+        csv.writer(stream,lineterminator="\n").writerows(output)

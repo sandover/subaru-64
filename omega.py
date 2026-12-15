@@ -27,11 +27,13 @@ def lookup(image, xy):
 
 
 def star_catalog(path, band):
+    # The reference extract has only r and i errors. Screen g stars by r quality.
+    quality_band = "r" if band == "g" else band
     with path.open() as stream:
         rows=list(csv.DictReader(stream))
     return np.asarray([[float(row['raMean']),float(row['decMean']),float(row[f'{band}MeanPSFMag'])]
                        for row in rows if 15.5<float(row[f'{band}MeanPSFMag'])<20.2
-                       and 0<float(row[f'{band}MeanPSFMagErr'])<.1])
+                       and 0<float(row[f'{quality_band}MeanPSFMagErr'])<.1])
 
 
 def chip_record(path):
