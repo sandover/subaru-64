@@ -14,6 +14,7 @@ def check(label, samples, counts):
 
 check("August 2013", np.load("early.npz")["scores"], (75,98,135,155))
 check("August 2016", np.load("august.npz")["scores"], (160,173,163))
+check("September 2016", np.load("september.npz")["scores"], (9,12,13))
 for filename, july, joint in [("wfi-samples",53,44),("alternate",54,48)]:
     values = np.load(filename+".npz")["values"]
     check(filename+" July", values[:2], (july,))

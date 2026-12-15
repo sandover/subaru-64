@@ -62,7 +62,7 @@ Allow about a minute after setup. Expect 35 positions, 0.1519″ RMS when checki
 
 ## Could a different camera extend the arc?
 
-[Checks in Chile, 2013–2016](extension/README.md) add 28 new image measurements and a wider test of light in OmegaCAM images. No independent date survives. The WFI analysis includes a correction to an early forecast. The Subaru fit and filing are unchanged.
+[Checks in Chile, 2013–2016](extension/README.md) add 29 new image measurements and a wider test of light in OmegaCAM images. No independent date survives. The WFI analysis includes a correction to an early forecast. The Subaru fit and filing are unchanged.
 
 ## Credit and reuse
 
