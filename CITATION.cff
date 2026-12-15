@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this proposed linkage and additional measurements. Credit COIAS for the original ten reports and Subaru Telescope / NAOJ and the HSC Collaboration for the data."
+type: dataset
+title: "Subaru 64 · Proposed four-season linkage of H493018, H493019 and H497339"
+authors:
+  - family-names: Harvey
+    given-names: Brandon
+date-released: 2026-12-14
+repository-code: "https://github.com/sandover/subaru-64"

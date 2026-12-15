@@ -128,3 +128,6 @@ for line in Path("SHA256SUMS").read_text().splitlines():
 import subprocess, sys
 
 subprocess.run([sys.executable, "timing.py"], check=True)
+
+from check_tables import check as check_exports
+check_exports()

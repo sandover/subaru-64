@@ -4,6 +4,8 @@
 
 Can three short trails from July 2015 explain a moving point in Subaru images from three other years? One orbit fits **35 positions on ten nights across 1,009 days**. It puts the object about 61 astronomical units from the Sun in July 2015. One astronomical unit is the average distance from Earth to the Sun.
 
+**Try the measurement yourself.** [Rebuild the 25 positions from individual image patches](MEASUREMENTS.md) without using the final orbit as an answer key. The search used earlier estimates of the path. Three faint exposures proved particularly sensitive to background light. Omitting them shifted the September 2027 forecast by 0.16″. A new season remains the best test.
+
 ![Six Subaru exposures show a faint point crossing the field to the lower right over three hours](figures/trail.png)
 
 *September 22, 2014. Read left to right across each row. Gold rings mark measured positions. Each panel shows the same sky, with north up and east left. White gaps mark missing data. Subaru Telescope / NAOJ and the HSC Collaboration.* [Remove the rings](figures/plain.png) · [Inspect all ten nights](figures/nights.png)
@@ -50,6 +52,7 @@ python3.13 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 python verify.py
+python measure.py --check --controls > replay.csv
 python refit.py
 ```
 
@@ -57,6 +60,6 @@ Allow about a minute after setup. Expect 35 positions, 0.1519″ RMS when checki
 
 ## Credit and reuse
 
-Please credit Brandon Harvey for the proposed linkage and additional measurements, COIAS contributors for the ten original positions, and the [HSC survey](https://doi.org/10.1093/pasj/psab122) for the observations. The National Astronomical Observatory of Japan operates Subaru Telescope on Maunakea. I acknowledge the cultural significance of Maunakea to the Native Hawaiian community.
+Please [cite Brandon Harvey](CITATION.cff) for the proposed linkage and additional measurements, COIAS contributors for the ten original positions, and the [HSC survey](https://doi.org/10.1093/pasj/psab122) for the observations. The National Astronomical Observatory of Japan operates Subaru Telescope on Maunakea. I acknowledge the cultural significance of Maunakea to the Native Hawaiian community.
 
 © 2026 Brandon Harvey. [MIT](LICENSE) covers my code. [CC BY 4.0](LICENSE-CC-BY-4.0.txt) covers my original writing, graphics and tables. Third-party observations, images and catalogs retain their own terms.

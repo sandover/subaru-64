@@ -69,3 +69,37 @@ for i in range(0, len(sky), 2):
         round((a[i + 1] - a[i]) * 3600 * np.cos(np.deg2rad(d[i])), 2),
         round((d[i + 1] - d[i]) * 3600, 2),
     )
+
+# Post-selection sensitivity check. Keep the published solution and spread unchanged.
+import csv
+
+weak = {
+    r["visit"]
+    for r in csv.DictReader(open("data/measurements.csv"))
+    if 2 * int(r["within_0_3"]) < int(r["trials"])
+}
+times = {
+    r["utc"] for r in csv.DictReader(open("data/exposures.csv")) if r["visit"] in weak
+}
+omit = np.array([r["utc"] in times for r in rows])
+assert omit.sum() == len(weak) == 3
+trim = least_squares(
+    lambda q: residual(q)[~omit].ravel(),
+    np.zeros(6),
+    jac=lambda q: jac(q)[~omit].reshape(-1, 6),
+    max_nfev=20,
+    ftol=1e-7,
+)
+assert trim.success
+err = np.linalg.norm(residual(trim.x), axis=1)
+shift = directions(initial + trim.x * scale, dt_future, future_obs) - sky
+print(
+    "Omitted visits",
+    sorted(weak),
+    "retained RMS",
+    np.sqrt(np.mean(err[~omit] ** 2)),
+    "held-out RMS",
+    np.sqrt(np.mean(err[omit] ** 2)),
+    "forecast shifts (arcsec)",
+    np.linalg.norm(shift[::2], axis=1) * 206264.806247,
+)

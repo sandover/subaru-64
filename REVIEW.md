@@ -4,7 +4,13 @@
 
 [Original records](astrometry/original.obs) · [10 COIAS positions](astrometry/original.psv) · [25 additional positions](astrometry/additional.psv) · [All 35](astrometry/primary.psv)
 
-For an independent orbit calculation, open the primary table in [Find_Orb](https://www.projectpluto.com/fo.htm). These pipe-separated ADES analysis files use a single local grouping label, S64test, and give UTC, decimal degrees and station T09. UNK leaves the reference catalog unspecified. The files omit submission metadata and per-observation weights. Do not add the component tables to the primary file. [export.py](export.py) writes them from [positions.csv](data/positions.csv). The original MPC records preserve the report identifiers and magnitudes.
+For an independent orbit calculation, read the primary table as pipe-separated text. Run `python check_tables.py` to compare times, station codes and angles with the fit inputs and original 80-column records. These pipe-separated ADES analysis files use a single local grouping label, S64test, and give UTC, decimal degrees and station T09. UNK leaves the reference catalog unspecified. The files omit submission metadata and per-observation weights. Do not add the component tables to the primary file. [export.py](export.py) writes them from [positions.csv](data/positions.csv). The original MPC records preserve the report identifiers and magnitudes.
+
+**Independent format check.** I parsed each file in `astrometry/*.psv` with Project Pluto’s [adestest](https://github.com/Bill-Gray/lunar/tree/110ab53d46e3e5f1952318360e7bb01cb4884674). From that source tree, run `make adestest`, then pass one PSV file to the executable. Observation counts, labels and stations matched. Times agreed within one millisecond and coordinates within 0.000000011 degrees after conversion. This checks the reader. An independent orbit solution would also test the dynamics and weighting.
+
+## Remeasure the source
+
+[Measurement instructions and sensitivity tests](MEASUREMENTS.md) · [Per-exposure results](data/measurements.csv). The fitting images and the display maps serve different purposes. Use the former for astrometry. The figures below center the field using published coordinates.
 
 ## Inspect the pixels
 
