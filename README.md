@@ -4,7 +4,7 @@
 
 Can three short trails from July 2015 explain a moving point in Subaru images from three other years? One orbit fits **35 positions on ten nights across 1,009 days**. It puts the object about 61 astronomical units from the Sun in July 2015. One astronomical unit is the average distance from Earth to the Sun.
 
-**Could stationary light explain the returns?** [Tests across four seasons and other telescopes](CHALLENGE.md) show that a stationary source nearly ties the predicted motion on August 8 and June 24. The ESO images add no secure night.
+**Could stationary light explain the returns?** [Tests across four seasons and other telescopes](CHALLENGE.md) show that a stationary source nearly ties the predicted motion on August 8 and June 24 and narrowly wins on June 27 in one test. The ESO images add no secure night.
 
 **Try the measurement yourself.** [Rebuild the 25 positions from individual image patches](MEASUREMENTS.md) without using the final orbit as an answer key. The search used earlier estimates of the path. Three faint exposures proved particularly sensitive to background light. Omitting them shifted the September 2027 forecast by 0.16″. A new season remains the best test.
 

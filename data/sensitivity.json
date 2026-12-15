@@ -1,0 +1,32 @@
+[
+  {
+    "positions": 31,
+    "held_rms_arcsec": {
+      "2017-06-24": 0.1206,
+      "2017-06-27": 0.1492
+    },
+    "retained_rms_arcsec": 0.1561,
+    "september_2027_shift_arcsec": 1.281
+  },
+  {
+    "positions": 28,
+    "held_rms_arcsec": {
+      "2015-08-08": 0.0979,
+      "2017-06-24": 0.1345,
+      "2017-06-27": 0.1658
+    },
+    "retained_rms_arcsec": 0.1612,
+    "september_2027_shift_arcsec": 2.455
+  },
+  {
+    "positions": 25,
+    "held_rms_arcsec": {
+      "2015-07-23": 0.1321,
+      "2015-08-08": 0.108,
+      "2017-06-24": 0.1669,
+      "2017-06-27": 0.1979
+    },
+    "retained_rms_arcsec": 0.1649,
+    "september_2027_shift_arcsec": 4.118
+  }
+]
