@@ -28,4 +28,16 @@ for missing in [
                    retained_rms_arcsec=round(float(np.mean(delta[keep]**2)**.5),4),
                    september_2027_shift_arcsec=round(float(np.linalg.norm(shift[4])*206264.806247),3)))
 print(json.dumps(outputs,indent=2))
-Path("data/sensitivity.json").write_text(json.dumps(outputs,indent=2)+"\n")
+import sys
+path = Path("data/sensitivity.json")
+if "--check" in sys.argv:
+    for actual, saved in zip(outputs, json.loads(path.read_text()), strict=True):
+        assert actual["positions"] == saved["positions"]
+        assert actual["held_rms_arcsec"].keys() == saved["held_rms_arcsec"].keys()
+        for date, value in actual["held_rms_arcsec"].items():
+            assert abs(value-saved["held_rms_arcsec"][date]) <= .000101
+        assert abs(actual["retained_rms_arcsec"]-saved["retained_rms_arcsec"]) <= .000101
+        key = "september_2027_shift_arcsec"
+        assert abs(actual[key]-saved[key]) <= .00101
+else:
+    path.write_text(json.dumps(outputs,indent=2)+"\n")

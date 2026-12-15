@@ -16,7 +16,7 @@ jobs:
       - run: python verify.py
       - run: python measure.py --check --controls > replay.csv
       - run: python order_tests.py --check && git diff --exit-code data/season-tests.csv data/contrast.csv data/orders.csv
-      - run: python sensitivity.py && git diff --exit-code data/sensitivity.json
+      - run: python sensitivity.py --check && git diff --exit-code data/sensitivity.json
       - run: python omega.py
       - run: python sequence.py && python flux.py
       - run: python decam.py && git diff --exit-code other/detectors.csv
